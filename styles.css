@@ -295,6 +295,45 @@ a {
   font-size: clamp(2.2rem, 5vw, 4rem);
 }
 
+.contact-hero {
+  min-height: calc(100vh - 130px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-grid {
+  align-items: center;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-card-highlight {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(215, 228, 222, 0.85));
+}
+
+.contact-tag {
+  display: inline-flex;
+  width: fit-content;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(30, 58, 52, 0.08);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact-button {
+  width: fit-content;
+  margin-top: auto;
+}
+
 @media (max-width: 920px) {
   .hero-grid,
   .stats,
